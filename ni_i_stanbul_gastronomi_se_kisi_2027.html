@@ -1,0 +1,1972 @@
+<!DOCTYPE html>
+<html lang="tr" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NİŞ. | İstanbul Gastronomi Seçkisi • 2027</title>
+  <meta name="description" content="İstanbul'un zirvesindeki 10 Michelin yıldızlı ve ikonik lüks restoran için 2027 özel gastronomi rehberi. Şef imzaları, en iyi masa taktikleri ve kıyafet kodları." />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans (Latin-ext for Turkish) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#070709',
+            charcoal: '#0F1014',
+            charcoalLight: '#16181F',
+            champagne: '#C9A97E',
+            champagneLight: '#E2C799',
+            ivory: '#F5F1EB',
+            taupe: '#9E9A93',
+            alabaster: '#F8F5F0',
+            bronze: '#8C6D46',
+            espresso: '#161412',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Quiet Luxury Custom Styles & CSS Variables */
+    :root {
+      --bg-main: #F8F5F0;
+      --bg-card: #FFFFFF;
+      --bg-elevated: #F2EDE4;
+      --text-primary: #161412;
+      --text-secondary: #5E5850;
+      --gold-accent: #8C6D46;
+      --gold-bright: #A88456;
+      --border-hairline: rgba(140, 109, 70, 0.22);
+      --border-strong: rgba(140, 109, 70, 0.45);
+    }
+
+    html.dark {
+      --bg-main: #070709;
+      --bg-card: #0F1014;
+      --bg-elevated: #16181F;
+      --text-primary: #F5F1EB;
+      --text-secondary: #9E9A93;
+      --gold-accent: #C9A97E;
+      --gold-bright: #E2C799;
+      --border-hairline: rgba(201, 169, 126, 0.20);
+      --border-strong: rgba(201, 169, 126, 0.48);
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .luxury-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease,
+                  box-shadow 0.35s ease;
+    }
+
+    .luxury-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: 0 20px 44px -16px rgba(0, 0, 0, 0.45), 0 0 24px -8px rgba(201, 169, 126, 0.14);
+    }
+
+    html:not(.dark) .luxury-card:hover {
+      box-shadow: 0 20px 40px -16px rgba(22, 20, 18, 0.12), 0 0 20px -6px rgba(140, 109, 70, 0.16);
+    }
+
+    .gold-hairline {
+      border-color: var(--border-hairline);
+    }
+
+    .hero-glow {
+      background: radial-gradient(ellipse 65% 50% at 50% 0%, rgba(201, 169, 126, 0.13) 0%, rgba(201, 169, 126, 0.03) 48%, transparent 75%);
+    }
+
+    html:not(.dark) .hero-glow {
+      background: radial-gradient(ellipse 65% 50% at 50% 0%, rgba(140, 109, 70, 0.12) 0%, rgba(140, 109, 70, 0.03) 50%, transparent 75%);
+    }
+
+    /* Modal Smooth Animation */
+    @keyframes modalReveal {
+      from { opacity: 0; transform: translateY(16px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-reveal {
+      animation: modalReveal 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(201, 169, 126, 0.28);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(201, 169, 126, 0.5);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Luxury Image Shimmer & Smooth Hover Zoom */
+    @keyframes luxuryShimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+
+    .photo-shimmer {
+      background: linear-gradient(110deg, #111115 25%, #1d1a16 50%, #111115 75%);
+      background-size: 200% 100%;
+      animation: luxuryShimmer 2.2s infinite linear;
+    }
+
+    .luxury-photo {
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+
+    .luxury-card:hover .luxury-photo {
+      transform: scale(1.06);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-champagne/30 selection:text-ivory">
+
+  <!-- ================= TOP LUXURY NAVBAR ================= -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-alabaster/85 dark:bg-obsidian/85 border-b gold-hairline transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Mark -->
+      <a href="#top" onclick="scrollToTop(event)" class="flex items-center gap-3.5 group focus:outline-none">
+        <span class="font-editorial text-3xl sm:text-4xl font-semibold tracking-wider text-espresso dark:text-ivory leading-none">
+          NİŞ<span class="text-bronze dark:text-champagne">.</span>
+        </span>
+        <span class="hidden sm:inline-block h-6 w-px bg-bronze/30 dark:bg-champagne/30"></span>
+        <span class="hidden sm:inline-block text-[10px] uppercase tracking-[0.26em] text-bronze dark:text-champagne font-medium">
+          İstanbul • 2027
+        </span>
+      </a>
+
+      <!-- Center & Right Actions -->
+      <nav class="flex items-center gap-2 sm:gap-5">
+        <a href="#secki" class="hidden md:inline-block text-xs uppercase tracking-[0.18em] text-espresso/75 dark:text-taupe hover:text-bronze dark:hover:text-champagneLight transition-colors">
+          Seçki (10)
+        </a>
+        <a href="#karsilastir" class="hidden md:inline-block text-xs uppercase tracking-[0.18em] text-espresso/75 dark:text-taupe hover:text-bronze dark:hover:text-champagneLight transition-colors">
+          Karşılaştır (VS)
+        </a>
+
+        <!-- Favorites Quick Filter -->
+        <button
+          onclick="toggleFavoritesFromNav()"
+          id="navFavBtn"
+          class="px-3.5 py-2 rounded-full border gold-hairline bg-white/60 dark:bg-charcoal/80 hover:border-bronze dark:hover:border-champagne text-xs uppercase tracking-[0.14em] flex items-center gap-2 transition-all"
+        >
+          <svg class="w-3.5 h-3.5 text-bronze dark:text-champagne" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span class="hidden sm:inline text-espresso dark:text-ivory">Favorilerim</span>
+          <span id="navFavCount" class="font-semibold text-bronze dark:text-champagneLight">0</span>
+        </button>
+
+        <!-- Dark / Light Luxury Mode Toggle -->
+        <button
+          onclick="toggleTheme()"
+          aria-label="Görünüm Modunu Değiştir"
+          class="w-10 h-10 rounded-full border gold-hairline bg-white/60 dark:bg-charcoal/80 hover:border-bronze dark:hover:border-champagne flex items-center justify-center text-bronze dark:text-champagneLight transition-all"
+        >
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg id="sunIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4.5" />
+            <line x1="12" y1="2" x2="12" y2="4" /><line x1="12" y1="20" x2="12" y2="22" />
+            <line x1="4.93" y1="4.93" x2="6.34" y2="6.34" /><line x1="17.66" y1="17.66" x2="19.07" y2="19.07" />
+            <line x1="2" y1="12" x2="4" y2="12" /><line x1="20" y1="12" x2="22" y2="12" />
+            <line x1="4.93" y1="19.07" x2="6.34" y2="17.66" /><line x1="17.66" y1="6.34" x2="19.07" y2="4.93" />
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg id="moonIcon" class="w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= EDITORIAL HERO SECTION ================= -->
+  <section id="top" class="relative overflow-hidden hero-glow pt-14 sm:pt-20 pb-14 sm:pb-16 border-b gold-hairline">
+    <!-- Subtle Atmospheric Fine-Dining Background Photo -->
+    <div class="absolute inset-0 pointer-events-none select-none overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=85"
+        alt="İstanbul Fine Dining Atmosferi"
+        class="w-full h-full object-cover opacity-[0.14] dark:opacity-[0.18] scale-105"
+        onerror="this.style.display='none'"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-alabaster/80 via-alabaster/70 to-alabaster dark:from-obsidian/80 dark:via-obsidian/75 dark:to-obsidian"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <!-- Eyebrow Label -->
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border gold-hairline bg-white/40 dark:bg-charcoal/60 mb-7">
+        <span class="w-1.5 h-1.5 rounded-full bg-bronze dark:bg-champagne"></span>
+        <span class="text-[11px] uppercase tracking-[0.26em] font-medium text-bronze dark:text-champagneLight">
+          İstanbul Gastronomi Seçkisi • 2027 Edisyonu
+        </span>
+      </div>
+
+      <!-- Grand Serif Headline -->
+      <h1 class="font-editorial text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight text-espresso dark:text-ivory leading-[1.06] mb-6">
+        İstanbul'un Zirvesindeki<br class="hidden sm:inline" />
+        <span class="italic text-bronze dark:text-champagneLight">On Masa.</span>
+      </h1>
+
+      <!-- Refined Subtitle -->
+      <p class="text-sm sm:text-base text-espresso/75 dark:text-taupe max-w-2xl mx-auto leading-relaxed font-light mb-9">
+        Michelin yıldızlı gastronomi tapınaklarından Boğaz'ın asırlık saray ve teras klasiklerine;
+        en iyi masa taktikleri, kıyafet kodları ve 2027 rezervasyon rehberiyle İstanbul'un en seçkin on adresi.
+      </p>
+
+      <!-- Hero CTAs -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-14">
+        <button
+          onclick="openConciergeModal()"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-bronze dark:bg-champagne hover:bg-bronze/90 dark:hover:bg-champagneLight text-white dark:text-obsidian text-xs uppercase tracking-[0.2em] font-semibold shadow-lg transition-all flex items-center justify-center gap-2.5"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+          </svg>
+          Bana Restoran Öner
+        </button>
+
+        <a
+          href="#secki"
+          class="w-full sm:w-auto px-7 py-3.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-xs uppercase tracking-[0.2em] text-espresso dark:text-ivory transition-all"
+        >
+          Seçkiyi İncele ↓
+        </a>
+      </div>
+
+      <!-- Minimalist Luxury Index Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 border-t border-b gold-hairline py-5 gap-y-5">
+        <div class="px-3 lg:border-r gold-hairline">
+          <div class="font-editorial text-2xl sm:text-3xl font-semibold text-espresso dark:text-ivory">10 Adres</div>
+          <div class="text-[11px] uppercase tracking-[0.18em] text-espresso/65 dark:text-taupe mt-0.5">İstanbul Zirve Seçkisi</div>
+        </div>
+        <div class="px-3 lg:border-r gold-hairline">
+          <div class="font-editorial text-2xl sm:text-3xl font-semibold text-bronze dark:text-champagneLight">8 Yıldız</div>
+          <div class="text-[11px] uppercase tracking-[0.18em] text-espresso/65 dark:text-taupe mt-0.5">Michelin Derecesi</div>
+        </div>
+        <div class="px-3 lg:border-r gold-hairline">
+          <div class="font-editorial text-2xl sm:text-3xl font-semibold text-espresso dark:text-ivory">8.000 – 18.500 ₺</div>
+          <div class="text-[11px] uppercase tracking-[0.18em] text-espresso/65 dark:text-taupe mt-0.5">Kişi Başı Ort. (2027)</div>
+        </div>
+        <div class="px-3">
+          <div class="font-editorial text-2xl sm:text-3xl font-semibold text-espresso dark:text-ivory">Özel Masa</div>
+          <div class="text-[11px] uppercase tracking-[0.18em] text-espresso/65 dark:text-taupe mt-0.5">Yalnızca Rezervasyonlu</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAIN SELECTION SECTION ================= -->
+  <main id="secki" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+
+    <!-- FILTER, SEARCH & SORT CONTROL BAR -->
+    <section class="luxury-card rounded-2xl p-4 sm:p-6 mb-10">
+      <!-- Top Row: Search + Region + Sort -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 mb-5">
+        <!-- Search Input -->
+        <div class="lg:col-span-5 relative">
+          <svg class="w-4 h-4 text-bronze dark:text-champagne absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Restoran, şef, semt veya imza tabak ara..."
+            class="w-full pl-11 pr-9 py-3 rounded-xl bg-alabaster/70 dark:bg-obsidian/80 border gold-hairline text-sm text-espresso dark:text-ivory placeholder-espresso/45 dark:placeholder-taupe/70 focus:outline-none focus:border-bronze dark:focus:border-champagne transition-colors"
+          />
+          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-taupe hover:text-ivory p-1" aria-label="Aramayı Temizle">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+          </button>
+        </div>
+
+        <!-- Region Dropdown -->
+        <div class="lg:col-span-3">
+          <select id="regionSelect" class="w-full px-4 py-3 rounded-xl bg-alabaster/70 dark:bg-obsidian/80 border gold-hairline text-sm text-espresso dark:text-ivory focus:outline-none focus:border-bronze dark:focus:border-champagne transition-colors">
+            <option value="Tümü">Tüm Bölgeler</option>
+            <option value="Boğaz Hattı">Boğaz Hattı</option>
+            <option value="Beyoğlu & Pera">Beyoğlu &amp; Pera</option>
+            <option value="Etiler & Ulus">Etiler &amp; Ulus</option>
+            <option value="Şişli & Bomonti">Şişli &amp; Bomonti</option>
+          </select>
+        </div>
+
+        <!-- Sort Dropdown -->
+        <div class="lg:col-span-4">
+          <select id="sortSelect" class="w-full px-4 py-3 rounded-xl bg-alabaster/70 dark:bg-obsidian/80 border gold-hairline text-sm text-espresso dark:text-ivory focus:outline-none focus:border-bronze dark:focus:border-champagne transition-colors">
+            <option value="prestige">Sıralama: Prestij &amp; Yıldız Sırası</option>
+            <option value="costDesc">Sıralama: Hesap (Yüksekten Düşüğe)</option>
+            <option value="costAsc">Sıralama: Hesap (Düşükten Yükseğe)</option>
+            <option value="difficulty">Sıralama: Rezervasyon Zorluğu</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Bottom Row: Category Pills + Personal Toggle Chips -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pt-4 border-t gold-hairline">
+        <!-- Category Pills -->
+        <div id="categoryPills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Right Chips: Favorites, Visited, Reset -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="favChipBtn" onclick="toggleFilterChip('favoritesOnly')" class="px-3.5 py-2 rounded-full border gold-hairline text-xs uppercase tracking-[0.12em] flex items-center gap-1.5 transition-all">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+            Favorilerim
+          </button>
+
+          <button id="visitedChipBtn" onclick="toggleFilterChip('visitedOnly')" class="px-3.5 py-2 rounded-full border gold-hairline text-xs uppercase tracking-[0.12em] flex items-center gap-1.5 transition-all">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+            Ziyaret Ettiklerim
+          </button>
+
+          <button onclick="resetFilters()" class="px-3 py-2 text-xs text-espresso/60 dark:text-taupe hover:text-bronze dark:hover:text-champagneLight transition-colors">
+            Sıfırla
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result Summary Line -->
+    <div class="flex items-center justify-between mb-6 px-1">
+      <p id="resultSummary" class="text-xs uppercase tracking-[0.18em] text-espresso/65 dark:text-taupe">
+        10 seçkin adresten 10 tanesi listeleniyor
+      </p>
+      <span id="visitedCounter" class="text-xs uppercase tracking-[0.18em] text-bronze dark:text-champagne font-medium">
+        0 / 10 Ziyaret Edildi
+      </span>
+    </div>
+
+    <!-- Restaurant Cards Grid -->
+    <div id="restaurantGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      <!-- Rendered dynamically by JS -->
+    </div>
+
+    <!-- Empty Filter State -->
+    <div id="emptyState" class="hidden luxury-card rounded-2xl p-12 text-center my-8">
+      <div class="font-editorial text-3xl text-espresso dark:text-ivory mb-2">Eşleşen Masa Bulunamadı</div>
+      <p class="text-sm text-espresso/65 dark:text-taupe mb-6 font-light">
+        Arama kriterlerinize veya seçili filtrelere uygun bir restoran bulunmuyor.
+      </p>
+      <button onclick="resetFilters()" class="px-6 py-2.5 rounded-full bg-bronze dark:bg-champagne text-white dark:text-obsidian text-xs uppercase tracking-[0.18em] font-semibold">
+        Filtreleri Sıfırla
+      </button>
+    </div>
+
+    <!-- ================= INTERACTIVE VS COMPARISON SECTION ================= -->
+    <section id="karsilastir" class="mt-20 sm:mt-24 pt-14 border-t gold-hairline scroll-mt-24">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-[11px] uppercase tracking-[0.26em] text-bronze dark:text-champagne font-medium block mb-3">
+          Yan Yana Kıyasla
+        </span>
+        <h2 class="font-editorial text-3xl sm:text-5xl font-medium text-espresso dark:text-ivory mb-3">
+          İki Masayı <span class="italic text-bronze dark:text-champagneLight">Karşılaştır</span>
+        </h2>
+        <p class="text-sm text-espresso/70 dark:text-taupe font-light">
+          Kararsız kaldığın iki mekanı seç; Michelin derecesi, 2027 hesap ortalaması, atmosfer, giyim tarzı ve en iyi masa ipucunu tek tabloda gör.
+        </p>
+      </div>
+
+      <!-- Quick Rivalry Presets -->
+      <div class="flex flex-wrap items-center justify-center gap-2 mb-7">
+        <span class="text-[10px] uppercase tracking-[0.2em] text-espresso/55 dark:text-taupe mr-1">Hızlı Düellolar:</span>
+        <button onclick="setComparePair('turk-fatih-tutak', 'sankai-by-nagaya')" class="px-3.5 py-1.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-xs text-espresso/80 dark:text-ivory/85 transition-colors">
+          TURK vs. Sankai
+        </button>
+        <button onclick="setComparePair('mikla', 'neolokal')" class="px-3.5 py-1.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-xs text-espresso/80 dark:text-ivory/85 transition-colors">
+          Mikla vs. Neolokal
+        </button>
+        <button onclick="setComparePair('tugra-ciragan', 'sunset-grill-bar')" class="px-3.5 py-1.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-xs text-espresso/80 dark:text-ivory/85 transition-colors">
+          Tuğra vs. Sunset
+        </button>
+        <button onclick="setComparePair('arkestra', 'ulus-29')" class="px-3.5 py-1.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-xs text-espresso/80 dark:text-ivory/85 transition-colors">
+          Arkestra vs. Ulus 29
+        </button>
+      </div>
+
+      <!-- Main VS Container -->
+      <div class="luxury-card rounded-2xl overflow-hidden">
+        <!-- Selector Bar -->
+        <div class="p-4 sm:p-6 border-b gold-hairline bg-alabaster/50 dark:bg-obsidian/50 grid grid-cols-1 md:grid-cols-11 gap-3 items-center">
+          <div class="md:col-span-5">
+            <label for="compareSelectA" class="block text-[10px] uppercase tracking-[0.2em] text-bronze dark:text-champagne font-semibold mb-1.5">
+              1. Restoran
+            </label>
+            <select id="compareSelectA" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-charcoal border gold-hairline text-sm font-medium text-espresso dark:text-ivory focus:outline-none focus:border-bronze dark:focus:border-champagne transition-colors"></select>
+          </div>
+
+          <!-- Center VS Swap Button -->
+          <div class="md:col-span-1 flex justify-center md:pt-5">
+            <button
+              onclick="swapCompare()"
+              title="Yer Değiştir"
+              aria-label="Restoranları Yer Değiştir"
+              class="w-11 h-11 rounded-full border border-bronze/50 dark:border-champagne/50 bg-bronze/10 dark:bg-champagne/15 hover:bg-bronze dark:hover:bg-champagne text-bronze dark:text-champagneLight hover:text-white dark:hover:text-obsidian font-editorial text-sm font-bold tracking-wider flex items-center justify-center transition-all"
+            >
+              VS
+            </button>
+          </div>
+
+          <div class="md:col-span-5">
+            <label for="compareSelectB" class="block text-[10px] uppercase tracking-[0.2em] text-bronze dark:text-champagne font-semibold mb-1.5">
+              2. Restoran
+            </label>
+            <select id="compareSelectB" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-charcoal border gold-hairline text-sm font-medium text-espresso dark:text-ivory focus:outline-none focus:border-bronze dark:focus:border-champagne transition-colors"></select>
+          </div>
+        </div>
+
+        <!-- Visual Photo Headers (Side by Side) -->
+        <div id="comparePhotos" class="grid grid-cols-1 sm:grid-cols-2 border-b gold-hairline divide-y sm:divide-y-0 sm:divide-x divide-bronze/20 dark:divide-champagne/20">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Side-by-Side Comparison Matrix -->
+        <div id="compareRows" class="divide-y divide-bronze/15 dark:divide-champagne/15">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Smart VS Insight Footer -->
+        <div id="compareSummary" class="p-5 sm:p-6 bg-bronze/[0.05] dark:bg-champagne/[0.06] border-t gold-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= MINIMALIST LUXURY FOOTER ================= -->
+  <footer class="border-t gold-hairline bg-white/40 dark:bg-charcoal/40 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+      <div>
+        <div class="font-editorial text-2xl font-semibold tracking-wider text-espresso dark:text-ivory">
+          NİŞ<span class="text-bronze dark:text-champagne">.</span>
+          <span class="font-sans text-[11px] uppercase tracking-[0.22em] text-espresso/60 dark:text-taupe font-normal ml-2">
+            İstanbul Gastronomi Seçkisi 2027
+          </span>
+        </div>
+        <p class="text-xs text-espresso/60 dark:text-taupe mt-1.5 font-light">
+          Belirtilen tutarlar 2027 yılı için kişi başı tahmini ortalama hesap olup şarap/içecek eşleşmeleri hariçtir.
+        </p>
+      </div>
+
+      <div class="text-xs uppercase tracking-[0.2em] text-bronze dark:text-champagne">
+        Tasarım &amp; Seçki: Yiğit Ünver
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= DETAIL MODAL ("ÖZEL DOSYA") ================= -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/75 backdrop-blur-md overflow-y-auto">
+    <div class="modal-reveal relative w-full max-w-3xl rounded-2xl bg-white dark:bg-charcoal border gold-hairline shadow-2xl overflow-hidden my-auto max-h-[92vh] flex flex-col">
+
+      <!-- Modal Bespoke Photo Header -->
+      <div id="modalHeaderBanner" class="relative h-56 sm:h-72 shrink-0 overflow-hidden border-b gold-hairline bg-obsidian photo-shimmer">
+        <!-- Injected dynamically -->
+      </div>
+
+      <!-- Modal Scrollable Content -->
+      <div class="p-5 sm:p-8 overflow-y-auto space-y-6">
+        <!-- Title & Chef -->
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+          <div>
+            <div id="modalBadges" class="flex flex-wrap items-center gap-2 mb-2.5"></div>
+            <h2 id="modalTitle" class="font-editorial text-3xl sm:text-4xl font-semibold text-espresso dark:text-ivory leading-tight"></h2>
+            <p id="modalChefCuisine" class="text-xs uppercase tracking-[0.18em] text-bronze dark:text-champagne mt-1.5"></p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button id="modalFavBtn" class="p-2.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne transition-colors" aria-label="Favorilere Ekle"></button>
+            <button id="modalVisitedBtn" class="px-3.5 py-2 rounded-full border gold-hairline text-xs uppercase tracking-[0.12em] flex items-center gap-1.5 transition-colors"></button>
+          </div>
+        </div>
+
+        <!-- Quick Info Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3.5 rounded-xl bg-alabaster/80 dark:bg-obsidian/70 border gold-hairline">
+            <span class="text-[10px] uppercase tracking-[0.16em] text-espresso/55 dark:text-taupe block mb-1">Kişi Başı Ort.</span>
+            <span id="modalCost" class="font-editorial text-xl font-semibold text-bronze dark:text-champagneLight"></span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-alabaster/80 dark:bg-obsidian/70 border gold-hairline">
+            <span class="text-[10px] uppercase tracking-[0.16em] text-espresso/55 dark:text-taupe block mb-1">Kıyafet Kodu</span>
+            <span id="modalDress" class="text-xs font-medium text-espresso dark:text-ivory"></span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-alabaster/80 dark:bg-obsidian/70 border gold-hairline">
+            <span class="text-[10px] uppercase tracking-[0.16em] text-espresso/55 dark:text-taupe block mb-1">Rezervasyon</span>
+            <span id="modalRes" class="text-xs font-medium text-espresso dark:text-ivory"></span>
+          </div>
+          <div class="p-3.5 rounded-xl bg-alabaster/80 dark:bg-obsidian/70 border gold-hairline">
+            <span class="text-[10px] uppercase tracking-[0.16em] text-espresso/55 dark:text-taupe block mb-1">Bölge</span>
+            <span id="modalRegion" class="text-xs font-medium text-espresso dark:text-ivory"></span>
+          </div>
+        </div>
+
+        <!-- Story & Atmosphere -->
+        <div>
+          <h3 class="text-[11px] uppercase tracking-[0.22em] text-bronze dark:text-champagne font-semibold mb-2">
+            Hikaye &amp; Atmosfer
+          </h3>
+          <p id="modalStory" class="text-sm text-espresso/80 dark:text-ivory/85 leading-relaxed font-light"></p>
+        </div>
+
+        <!-- Chef's Signature Dishes -->
+        <div>
+          <h3 class="text-[11px] uppercase tracking-[0.22em] text-bronze dark:text-champagne font-semibold mb-3">
+            Şefin İmzası &amp; Öne Çıkan Tabaklar
+          </h3>
+          <ul id="modalDishes" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-espresso/85 dark:text-ivory/90 font-light">
+            <!-- Rendered dynamically -->
+          </ul>
+        </div>
+
+        <!-- Highlighted Gold-Bordered Box: Insider Special Info -->
+        <div class="p-5 sm:p-6 rounded-2xl border border-bronze/45 dark:border-champagne/45 bg-bronze/[0.04] dark:bg-champagne/[0.05] space-y-4">
+          <div class="flex items-center gap-2">
+            <svg class="w-4 h-4 text-bronze dark:text-champagneLight" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2L15 8.5L22 9.5L17 14.5L18.2 21.5L12 18.2L5.8 21.5L7 14.5L2 9.5L9 8.5L12 2Z" />
+            </svg>
+            <h3 class="text-xs uppercase tracking-[0.22em] text-bronze dark:text-champagneLight font-semibold">
+              Özel Bilgiler &amp; İçeriden İpuçları
+            </h3>
+          </div>
+
+          <div class="space-y-3 text-sm leading-relaxed font-light">
+            <div>
+              <span class="font-semibold text-espresso dark:text-ivory">En İyi Masa: </span>
+              <span id="modalBestTable" class="text-espresso/80 dark:text-ivory/85"></span>
+            </div>
+            <div>
+              <span class="font-semibold text-espresso dark:text-ivory">Rezervasyon Taktiği: </span>
+              <span id="modalResTip" class="text-espresso/80 dark:text-ivory/85"></span>
+            </div>
+            <div>
+              <span class="font-semibold text-espresso dark:text-ivory">Az Bilinen Detay: </span>
+              <span id="modalExtraDetail" class="text-espresso/80 dark:text-ivory/85"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personal Note (Auto-saved in localStorage) -->
+        <div class="pt-2">
+          <div class="flex items-center justify-between mb-2">
+            <label for="modalPersonalNote" class="text-[11px] uppercase tracking-[0.22em] text-bronze dark:text-champagne font-semibold">
+              Kişisel Notun
+            </label>
+            <span id="noteStatus" class="text-[11px] text-bronze dark:text-champagneLight opacity-0 transition-opacity">
+              ✓ Otomatik kaydedildi
+            </span>
+          </div>
+          <textarea
+            id="modalPersonalNote"
+            rows="2"
+            placeholder="Örn: Yıldönümü için pencere kenarı iste, şarap eşleşmesini dene..."
+            class="w-full p-3.5 rounded-xl bg-alabaster/70 dark:bg-obsidian/80 border gold-hairline text-sm text-espresso dark:text-ivory placeholder-espresso/45 dark:placeholder-taupe/70 focus:outline-none focus:border-bronze dark:focus:border-champagne resize-none"
+          ></textarea>
+        </div>
+
+        <!-- Modal Footer Actions -->
+        <div class="pt-4 border-t gold-hairline flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <a
+              id="modalMapsLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-5 py-2.5 rounded-full bg-bronze dark:bg-champagne hover:bg-bronze/90 dark:hover:bg-champagneLight text-white dark:text-obsidian text-xs uppercase tracking-[0.18em] font-semibold inline-flex items-center gap-2 transition-colors"
+            >
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              Google Haritalar'da Aç
+            </a>
+
+            <button
+              id="modalCompareBtn"
+              class="px-4 py-2.5 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-xs uppercase tracking-[0.16em] text-bronze dark:text-champagneLight font-medium transition-colors"
+            >
+              VS'de Karşılaştır
+            </button>
+          </div>
+
+          <button
+            onclick="closeDetailModal()"
+            class="px-5 py-2.5 rounded-full border gold-hairline text-xs uppercase tracking-[0.18em] text-espresso dark:text-ivory hover:border-bronze dark:hover:border-champagne transition-colors"
+          >
+            Dosyayı Kapat
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CONCIERGE MODAL ("BANA RESTORAN ÖNER") ================= -->
+  <div id="conciergeModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/75 backdrop-blur-md overflow-y-auto">
+    <div class="modal-reveal relative w-full max-w-xl rounded-2xl bg-white dark:bg-charcoal border gold-hairline shadow-2xl p-6 sm:p-8 my-auto">
+      <!-- Close Button -->
+      <button onclick="closeConciergeModal()" aria-label="Kapat" class="absolute top-5 right-5 w-9 h-9 rounded-full border gold-hairline flex items-center justify-center text-espresso/70 dark:text-taupe hover:text-bronze dark:hover:text-champagneLight transition-colors">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <span class="text-[10px] uppercase tracking-[0.26em] text-bronze dark:text-champagne font-semibold block mb-1.5">
+        NİŞ. Concierge • Masa Eşleştirici
+      </span>
+      <h2 class="font-editorial text-3xl font-semibold text-espresso dark:text-ivory mb-2">
+        Bana Restoran Öner
+      </h2>
+      <p class="text-xs sm:text-sm text-espresso/65 dark:text-taupe font-light mb-6">
+        Akşamın ruhunu seçin, İstanbul'un en seçkin on masasından size en uygun olanı anında belirleyelim.
+      </p>
+
+      <!-- Step Form -->
+      <div id="conciergeForm" class="space-y-5">
+        <!-- 1. Occasion -->
+        <div>
+          <label class="block text-[11px] uppercase tracking-[0.18em] text-bronze dark:text-champagne font-semibold mb-2">
+            1. Akşamın Amacı
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="purposeOptions">
+            <button type="button" onclick="selectConciergeOption('purpose', 'gastronomy', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Saf Gastronomi Şöleni</button>
+            <button type="button" onclick="selectConciergeOption('purpose', 'romantic', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Romantik &amp; Boğaz Manzarası</button>
+            <button type="button" onclick="selectConciergeOption('purpose', 'business', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Prestijli İş Yemeği</button>
+            <button type="button" onclick="selectConciergeOption('purpose', 'nightlife', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Şık &amp; Enerjik Gece</button>
+          </div>
+        </div>
+
+        <!-- 2. Cuisine -->
+        <div>
+          <label class="block text-[11px] uppercase tracking-[0.18em] text-bronze dark:text-champagne font-semibold mb-2">
+            2. Mutfak Tarzı
+          </label>
+          <div class="grid grid-cols-2 gap-2.5" id="cuisineOptions">
+            <button type="button" onclick="selectConciergeOption('cuisine', 'turkish', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Modern Türk / Anadolu</button>
+            <button type="button" onclick="selectConciergeOption('cuisine', 'japanese', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Japon / Omakase</button>
+            <button type="button" onclick="selectConciergeOption('cuisine', 'european', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Akdeniz &amp; Avrupa</button>
+            <button type="button" onclick="selectConciergeOption('cuisine', 'any', this)" class="concierge-opt px-3.5 py-2.5 rounded-xl border gold-hairline text-left text-xs sm:text-sm transition-all">Fark Etmez</button>
+          </div>
+        </div>
+
+        <!-- 3. Budget -->
+        <div>
+          <label class="block text-[11px] uppercase tracking-[0.18em] text-bronze dark:text-champagne font-semibold mb-2">
+            3. Bütçe Seviyesi
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="budgetOptions">
+            <button type="button" onclick="selectConciergeOption('budget', 'peak', this)" class="concierge-opt px-3 py-2.5 rounded-xl border gold-hairline text-center text-xs transition-all">Zirve (10.000 ₺+)</button>
+            <button type="button" onclick="selectConciergeOption('budget', 'upper', this)" class="concierge-opt px-3 py-2.5 rounded-xl border gold-hairline text-center text-xs transition-all">Üst Segment (10.000 ₺ Altı)</button>
+            <button type="button" onclick="selectConciergeOption('budget', 'any', this)" class="concierge-opt px-3 py-2.5 rounded-xl border gold-hairline text-center text-xs transition-all">Fark Etmez</button>
+          </div>
+        </div>
+
+        <button
+          onclick="computeConciergeMatch()"
+          class="w-full py-3.5 rounded-full bg-bronze dark:bg-champagne hover:bg-bronze/90 dark:hover:bg-champagneLight text-white dark:text-obsidian text-xs uppercase tracking-[0.2em] font-semibold transition-all mt-2"
+        >
+          En Uygun Masayı Bul
+        </button>
+      </div>
+
+      <!-- Match Result View -->
+      <div id="conciergeResult" class="hidden space-y-5">
+        <div class="rounded-2xl overflow-hidden border border-bronze/45 dark:border-champagne/45 bg-bronze/[0.04] dark:bg-champagne/[0.05]">
+          <div class="relative h-44 w-full overflow-hidden bg-obsidian photo-shimmer">
+            <img id="matchPhoto" alt="" class="w-full h-full object-cover" onerror="handleImgFallback(this)" />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/25 to-transparent"></div>
+            <span class="absolute top-3.5 left-4 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-champagne/35 text-[10px] uppercase tracking-[0.22em] text-champagneLight font-semibold">
+              NİŞ. Concierge Eşleşmesi
+            </span>
+          </div>
+          <div class="p-5">
+            <h3 id="matchTitle" class="font-editorial text-3xl font-semibold text-espresso dark:text-ivory"></h3>
+            <p id="matchMeta" class="text-xs uppercase tracking-[0.16em] text-bronze dark:text-champagne mt-1 mb-3"></p>
+            <p id="matchReason" class="text-sm text-espresso/80 dark:text-ivory/85 leading-relaxed font-light"></p>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center gap-3">
+          <button
+            id="openMatchedDossierBtn"
+            class="w-full sm:flex-1 py-3 rounded-full bg-bronze dark:bg-champagne text-white dark:text-obsidian text-xs uppercase tracking-[0.18em] font-semibold transition-colors"
+          >
+            Özel Dosyayı Aç →
+          </button>
+          <button
+            onclick="resetConcierge()"
+            class="w-full sm:w-auto px-6 py-3 rounded-full border gold-hairline text-xs uppercase tracking-[0.18em] text-espresso dark:text-ivory hover:border-bronze dark:hover:border-champagne transition-colors"
+          >
+            Tekrar Seç
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST CONTAINER ================= -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ================= APPLICATION JAVASCRIPT ================= -->
+  <script>
+    // =========================================================================
+    // 1. SAFE LOCALSTORAGE HELPER
+    // =========================================================================
+    const Store = {
+      get(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw !== null ? JSON.parse(raw) : fallback;
+        } catch (err) {
+          return fallback;
+        }
+      },
+      set(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (err) {
+          // Ignore storage quota or iframe restrictions
+        }
+      }
+    };
+
+    // =========================================================================
+    // 2. THE 10 LUXURY ISTANBUL RESTAURANTS (2027 EDITION + LUXURY PHOTOS)
+    // =========================================================================
+    const FALLBACK_PHOTO = 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80';
+
+    function handleImgFallback(imgEl) {
+      if (!imgEl) return;
+      if (imgEl.dataset.fallbackApplied === '1') {
+        imgEl.style.opacity = '0';
+        return;
+      }
+      imgEl.dataset.fallbackApplied = '1';
+      imgEl.src = FALLBACK_PHOTO;
+    }
+
+    const RESTAURANTS = [
+      {
+        id: 'turk-fatih-tutak',
+        rank: 1,
+        name: 'TURK Fatih Tutak',
+        neighborhood: 'Bomonti, Şişli',
+        region: 'Şişli & Bomonti',
+        categoryLabel: '2 Michelin Yıldızı',
+        michelinStars: 2,
+        greenStar: false,
+        tier: '2-michelin',
+        cuisine: 'Avangart Modern Türk',
+        cuisineGroup: 'turkish',
+        chef: 'Fatih Tutak',
+        avgCost: 16500,
+        avgCostDisplay: '14.500 – 18.500 ₺',
+        dressCode: 'Smart Elegant',
+        reservation: '4–6 Hafta Önce',
+        difficulty: 5,
+        purposes: ['gastronomy', 'business'],
+        photo: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85',
+        summary: "Türkiye'nin ilk ve tek 2 Michelin yıldızlı restoranı; Anadolu hafızasını yüksek teknikle geleceğe taşıyan benzersiz bir tadım deneyimi.",
+        story: "Eski Bomonti bira fabrikasının hemen yanında, dışarıdan son derece gizemli bir girişle açılan TURK, misafirlerini karanlık ve dramatik bir sahne atmosferine alır. Şef Fatih Tutak, çocukluk anılarından ve Anadolu'nun unutulmuş malzemelerinden ilham alarak her sezon değişen tek bir tadım menüsü sunar.",
+        signatures: [
+          'Annemden (Anne Mantısı)',
+          'Trakya Kuzu & Fermente Soslar',
+          'İsli Midye & Tarhana',
+          "Balık Ekmek'in Yeniden Yorumu"
+        ],
+        insider: {
+          bestTable: "Şefin mutfağını doğrudan gören açık mutfak karşısındaki ön masalar veya 'Chef's Table'.",
+          reservationTip: "Rezervasyonlar her ayın başında online açılır ve dakikalar içinde dolar; en az 4–6 hafta önceden çevrimiçi rezervasyon şart.",
+          extraDetail: "Mutfaktaki fermente kilerinde Anadolu'nun farklı köylerinden gelen yüzlerce yıllık tekniklerle yıllandırılan özel sirke ve garumlar saklanır."
+        }
+      },
+      {
+        id: 'neolokal',
+        rank: 2,
+        name: 'Neolokal',
+        neighborhood: 'Karaköy (SALT Galata), Beyoğlu',
+        region: 'Beyoğlu & Pera',
+        categoryLabel: '1 Michelin + Yeşil Yıldız',
+        michelinStars: 1,
+        greenStar: true,
+        tier: '1-michelin',
+        cuisine: 'Anadolu & Sürdürülebilir Modern Türk',
+        cuisineGroup: 'turkish',
+        chef: 'Maksut Aşkar',
+        avgCost: 11250,
+        avgCostDisplay: '9.500 – 13.000 ₺',
+        dressCode: 'Smart Casual',
+        reservation: '2–3 Hafta Önce',
+        difficulty: 4,
+        purposes: ['gastronomy', 'romantic', 'business'],
+        photo: 'https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=1200&q=85',
+        summary: "Tarihi Osmanlı Bankası binasının içinde, Haliç'e bakan yüksek tavanlı salonda toprağa saygılı modern Anadolu gastronomisi.",
+        story: "SALT Galata'nın 19. yüzyıldan kalma görkemli taş mimarisinde yer alan Neolokal, sürdürülebilirliği temsil eden Michelin Yeşil Yıldızı'nı da taşıyor. Kaybolmaya yüz tutmuş yerel tarifler, şef Maksut Aşkar'ın çağdaş estetiğiyle yeniden hayat buluyor.",
+        signatures: [
+          'Toprak & Kök Sebzeler',
+          'Eski Usul İçli Köfte Yorumu',
+          'Modern Katmer & Tuzlu Yoğurt',
+          'Anadolu Peynirleri Arabası'
+        ],
+        insider: {
+          bestTable: "Tarihi Osmanlı Bankası binasının yüksek kemerli pencerelerinden Haliç ve Tarihi Yarımada'ya bakan köşe masalar.",
+          reservationTip: "Gün batımı saatleri (19:00–19:30) için 2–3 hafta önceden yer ayırtılmalı; Pazartesi günleri kapalıdır.",
+          extraDetail: "Unutulmaya yüz tutmuş Anadolu tariflerini kayıt altına alan kendi gastronomi arşivi ve sıfır atık laboratuvarı bulunur."
+        }
+      },
+      {
+        id: 'sankai-by-nagaya',
+        rank: 3,
+        name: 'Sankai by Nagaya',
+        neighborhood: 'Bebek (Bebek Hotel), Beşiktaş',
+        region: 'Boğaz Hattı',
+        categoryLabel: '1 Michelin Yıldızı',
+        michelinStars: 1,
+        greenStar: false,
+        tier: '1-michelin',
+        cuisine: 'Edomae Omakase & Japon Kaiseki',
+        cuisineGroup: 'japanese',
+        chef: 'Yoshizumi Nagaya & Hiroko Shibata',
+        avgCost: 15250,
+        avgCostDisplay: '13.500 – 17.000 ₺',
+        dressCode: 'Smart Elegant',
+        reservation: '3–4 Hafta Önce',
+        difficulty: 5,
+        purposes: ['gastronomy', 'romantic'],
+        photo: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1200&q=85',
+        summary: "Yalnızca 24 kişilik seçkin kapasitesiyle Boğaz'ın tam kıyısında, Japon ustaların elinden çıkan saf Edomae sushi ve Kaiseki sanatı.",
+        story: "Düsseldorf'un ünlü Michelin yıldızlı şefi Yoshizumi Nagaya'nın İstanbul imzası olan Sankai, Bebek Hotel'in üçüncü katında son derece mahrem ve meditatif bir alan sunar. Türkiye denizlerinin en taze balıkları, Japonya'dan gelen nadir malzemelerle birleşir.",
+        signatures: [
+          '12 Aşamalı Edomae Sushi Omakase',
+          'Wagyu Tataki & Trüf',
+          'Boğaz Balıkları Sashimi',
+          'Matcha ve Yuzu Tatlı Finali'
+        ],
+        insider: {
+          bestTable: "Sadece 24 kişilik salonda şefin bıçak ustalığını santim santim izleyeceğin ahşap sushi tezgahı (counter).",
+          reservationTip: "Çok kısıtlı kapasite nedeniyle özellikle Cuma–Cumartesi için en az 3 hafta önceden rezervasyon gerekir.",
+          extraDetail: "Bebek Hotel'in üçüncü katında gizli bir kulüp atmosferindedir; Boğaz sularının hemen üstünde Tokyo standartlarında Edomae deneyimi sunar."
+        }
+      },
+      {
+        id: 'mikla',
+        rank: 4,
+        name: 'Mikla',
+        neighborhood: 'Tepebaşı (The Marmara Pera), Beyoğlu',
+        region: 'Beyoğlu & Pera',
+        categoryLabel: '1 Michelin Yıldızı',
+        michelinStars: 1,
+        greenStar: false,
+        tier: '1-michelin',
+        cuisine: 'Yeni Anadolu Mutfağı',
+        cuisineGroup: 'turkish',
+        chef: 'Mehmet Gürs & Cihan Çetinkaya',
+        avgCost: 10750,
+        avgCostDisplay: '9.000 – 12.500 ₺',
+        dressCode: 'Smart Elegant',
+        reservation: '2–3 Hafta Önce',
+        difficulty: 4,
+        purposes: ['romantic', 'gastronomy', 'business'],
+        photo: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=85',
+        summary: "İstanbul'un 360 derece panoramik siluetine tepeden bakan, Yeni Anadolu Mutfağı akımının öncüsü ve şehrin en ikonik çatı restoranı.",
+        story: "2005'ten bu yana İstanbul'un fine dining çıtasını belirleyen Mikla, The Marmara Pera'nın en üst katında yer alır. Bir yanında Ayasofya ve Topkapı Sarayı, diğer yanında Boğaz ışıklarıyla şehrin en çarpıcı akşam yemeği sahnesidir.",
+        signatures: [
+          'Ahtapot & Semizotu',
+          'Trakya Kıvırcık Kuzu',
+          'Kurutulmuş İskenderun Karidesi',
+          'Yanık Sütlaç'
+        ],
+        insider: {
+          bestTable: "Topkapı Sarayı, Ayasofya ve Haliç'i 360 derece kucaklayan güney cephesi cam kenarı.",
+          reservationTip: "Akşam yemeğinden 45 dakika önce teras barında gün batımı kokteyli için rezervasyona mutlaka not düşün.",
+          extraDetail: "Mikla'nın mutfağında tam zamanlı bir gıda antropoloğu yıllarca Anadolu'nun küçük üreticilerini haritalayarak menüyü şekillendirmiştir."
+        }
+      },
+      {
+        id: 'arkestra',
+        rank: 5,
+        name: 'Arkestra',
+        neighborhood: 'Etiler, Beşiktaş',
+        region: 'Etiler & Ulus',
+        categoryLabel: '1 Michelin Yıldızı',
+        michelinStars: 1,
+        greenStar: false,
+        tier: '1-michelin',
+        cuisine: 'Modern Avrupa & Asya Dokunuşları',
+        cuisineGroup: 'european',
+        chef: 'Cenk Debensason',
+        avgCost: 10000,
+        avgCostDisplay: '8.500 – 11.500 ₺',
+        dressCode: 'Smart Chic',
+        reservation: '2–3 Hafta Önce',
+        difficulty: 4,
+        purposes: ['nightlife', 'gastronomy'],
+        photo: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=85',
+        summary: "1960'lar mimarisindeki şık bir Etiler villasında; alt katta yıldızlı yüksek gastronomi, üst katta plak eşliğinde seçkin bir listening bar.",
+        story: "Şef Cenk Debensason'un müzik ve gastronomiyi aynı çatı altında buluşturduğu Arkestra, şehrin en stil sahibi kalabalığını ağırlar. Fransız mutfak tekniklerini Asya aromalarıyla harmanlayan tabaklar, rafine ve enerjik bir atmosferde servis edilir.",
+        signatures: [
+          'Brioche & Kemik İliği',
+          'Torik Sashimi',
+          'Dry-Aged Ördek Göğsü',
+          'Karamelize Muzlu Mille-Feuille'
+        ],
+        insider: {
+          bestTable: "1960'lar modernist villanın alt katındaki sıcak aydınlatmalı ana salonun merkez masaları.",
+          reservationTip: "Yemek sonrası üst kattaki 'Listening Room' plak barında kokteyl devamı için rezervasyonda mutlaka yer ayırtın.",
+          extraDetail: "1960'lardan kalma ikonik bir Etiler villasında yer alır; yemekten sonra üst katta hi-fi ses sistemiyle nadir plaklar eşliğinde gece devam eder."
+        }
+      },
+      {
+        id: 'nicole',
+        rank: 6,
+        name: 'Nicole',
+        neighborhood: 'Tomtom (Tomtom Suites), Beyoğlu',
+        region: 'Beyoğlu & Pera',
+        categoryLabel: '1 Michelin Yıldızı',
+        michelinStars: 1,
+        greenStar: false,
+        tier: '1-michelin',
+        cuisine: 'Çağdaş Türk & Fransız Teknikleri',
+        cuisineGroup: 'turkish',
+        chef: 'Serkan Aksoy',
+        avgCost: 10500,
+        avgCostDisplay: '9.000 – 12.000 ₺',
+        dressCode: 'Smart Elegant',
+        reservation: '2–3 Hafta Önce',
+        difficulty: 3,
+        purposes: ['romantic', 'gastronomy'],
+        photo: 'https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=1200&q=85',
+        summary: "1901 yapımı tarihi Fransisken rahibeler binasının terasında, romantik Tarihi Yarımada manzarası eşliğinde zarif bir gastronomi deneyimi.",
+        story: "Adını binanın eski sakinlerinden Rahibe Agnès Marthe Nicole'den alan restoran, sakin, fısıltılı ve son derece romantik bir atmosfere sahiptir. Şef Serkan Aksoy, klasik Fransız sos disiplinini geleneksel Türk ve Orta Doğu baharatlarıyla zarifçe birleştirir.",
+        signatures: [
+          'Dolma Yorumu',
+          'Kalkan Balığı & Safranlı Emülsiyon',
+          'Keşkek ve Trüf Mantarı',
+          'Safranlı & Narenciyeli Tatlılar'
+        ],
+        insider: {
+          bestTable: "Tarihi Yarımada silüetine karşı teras hattındaki iki kişilik romantik masalar.",
+          reservationTip: "Özellikle yıldönümü ve özel kutlamalarda teras kenarı için 2–3 hafta önceden teyit alın.",
+          extraDetail: "Adını, 1901'de inşa edilen eski Fransisken Rahibeler Evi'nin son başrahibesi Agnès Marthe Nicole'den alır."
+        }
+      },
+      {
+        id: 'araka',
+        rank: 7,
+        name: 'Araka',
+        neighborhood: 'Yeniköy, Sarıyer',
+        region: 'Boğaz Hattı',
+        categoryLabel: '1 Michelin Yıldızı',
+        michelinStars: 1,
+        greenStar: false,
+        tier: '1-michelin',
+        cuisine: 'Mevsimsel, Sebze & Deniz Ürünleri',
+        cuisineGroup: 'turkish',
+        chef: 'Pınar Taşdemir',
+        avgCost: 9250,
+        avgCostDisplay: '8.000 – 10.500 ₺',
+        dressCode: 'Smart Casual',
+        reservation: '2 Hafta Önce',
+        difficulty: 4,
+        purposes: ['gastronomy', 'romantic'],
+        photo: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=85',
+        summary: "Yeniköy'ün sessiz ara sokaklarında, şef Pınar Taşdemir'in baharatlar, otlar ve sebzelerle kurduğu özgün, cesur ve samimi lezzet dünyası.",
+        story: "Gösterişten uzak ama tabaktaki derinliğiyle büyüleyen Araka, klasik ağır fine dining kalıplarını kırar. Pınar Taşdemir, acı, ekşi ve aromatik ot dengelerini ustalıkla kullanarak her ziyaretçiye sürprizli ve akılda kalıcı tabaklar sunar.",
+        signatures: [
+          'Zahterli Kuzu',
+          'Balkabağı & Kestaneli Deniz Tarağı',
+          'Acı-Ekşi Ot Soslu Balıklar',
+          'Deniz Mahsullü Tarhana'
+        ],
+        insider: {
+          bestTable: "Yeniköy'ün sakin ara sokağına bakan ferah bahçe bölümü veya iç mekandaki sıcak ahşap köşeler.",
+          reservationTip: "Hafta içi akşamları çok daha dingin bir deneyim sunar; hafta sonu için 2 hafta önceden aranmalı.",
+          extraDetail: "Şef Pınar Taşdemir, neredeyse hiç tereyağı ve krema kullanmadan yoğun baharatlar, fermente soslar ve taze otlarla derin tatlar kurar."
+        }
+      },
+      {
+        id: 'tugra-ciragan',
+        rank: 8,
+        name: 'Tuğra Restaurant',
+        neighborhood: 'Çırağan Palace Kempinski, Beşiktaş',
+        region: 'Boğaz Hattı',
+        categoryLabel: 'Michelin Seçkisi • Saray',
+        michelinStars: 0,
+        greenStar: false,
+        tier: 'ikonik',
+        cuisine: 'Klasik Osmanlı Saray Mutfağı',
+        cuisineGroup: 'turkish',
+        chef: 'Emre İnanır',
+        avgCost: 12250,
+        avgCostDisplay: '10.000 – 14.500 ₺',
+        dressCode: 'Formal / Smart Elegant',
+        reservation: '2–3 Hafta Önce',
+        difficulty: 3,
+        purposes: ['business', 'romantic'],
+        photo: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=85',
+        summary: "Gerçek bir Osmanlı sarayının mermer sütunları altında, Boğaz'ın tam kenarında asırlık saray reçetelerinin yaşatıldığı ihtişamlı akşam yemeği.",
+        story: "Çırağan Sarayı'nın tarihi birinci katında yer alan Tuğra, yalnızca yemek değil, bir devlet protokolü zarafeti sunar. Yüksek tavanlar, gümüş servis takımları ve Boğaz sularına dokunan teras, özellikle uluslararası misafirleri ağırlamak için eşsizdir.",
+        signatures: [
+          'Testi Kebabı (Seremonili Servis)',
+          'Vişneli Yaprak Sarma',
+          'Hünkar Beğendi',
+          'Tarihi Saray Şerbetleri'
+        ],
+        insider: {
+          bestTable: "Tarihi sarayın birinci katındaki mermer sütunlu Boğaz terasının en ön sırası.",
+          reservationTip: "Yaz aylarında Boğaz'a sıfır teras masaları haftalar öncesinden dolar; şort ve spor ayakkabı kesinlikle kabul edilmez.",
+          extraDetail: "Tariflerin bir kısmı Topkapı Sarayı arşivlerindeki 15. ve 19. yüzyıl Osmanlı mutfak defterlerinden birebir araştırılarak uyarlanmıştır."
+        }
+      },
+      {
+        id: 'sunset-grill-bar',
+        rank: 9,
+        name: 'Sunset Grill & Bar',
+        neighborhood: 'Ulus, Beşiktaş',
+        region: 'Etiler & Ulus',
+        categoryLabel: 'Michelin Seçkisi • İkonik',
+        michelinStars: 0,
+        greenStar: false,
+        tier: 'ikonik',
+        cuisine: 'Akdeniz, Fine Grill & Japon Sushi Bar',
+        cuisineGroup: 'european',
+        chef: 'Mardino & Hiroki Takemura',
+        avgCost: 10250,
+        avgCostDisplay: '8.500 – 12.000 ₺',
+        dressCode: 'Smart Chic',
+        reservation: '10–14 Gün Önce',
+        difficulty: 3,
+        purposes: ['business', 'romantic', 'nightlife'],
+        photo: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85',
+        summary: "30 yılı aşkın süredir İstanbul cemiyet ve iş dünyasının zirvesi; Boğaz Köprüsü'ne kuş bakışı bakan efsanevi manzara ve ödüllü şarap kavı.",
+        story: "Ulus Parkı'nın zirvesinde konumlanan Sunset, İstanbul'da lüks restoran kültürünü kuran en köklü kurumdur. Akdeniz mutfağı, yüksek kaliteli steak kesimleri ve usta Hiroki Takemura yönetimindeki Sushi Bar aynı kusursuz servis standardında buluşur.",
+        signatures: [
+          'Black Cod Miso',
+          'Kuru Dinlendirilmiş Bonfile',
+          'İmzalı Sushi Rolleri',
+          'Sunset Klasik Çikolatalı Sufle'
+        ],
+        insider: {
+          bestTable: "Ulus Parkı tepesinden Boğaz Köprüsü'nü kartpostal gibi gören terasın ön hattı.",
+          reservationTip: "İstanbul sosyetesinin klasiklerindendir; Cuma–Cumartesi 20:30 servisi için en az 10–14 gün önceden rezervasyon gerekir.",
+          extraDetail: "1994'ten beri İstanbul'da fine dining kültürünü şekillendiren mekan, şehre üst segment Japon sushi barı konseptini ilk getirenlerden biridir."
+        }
+      },
+      {
+        id: 'ulus-29',
+        rank: 10,
+        name: 'Ulus 29',
+        neighborhood: 'Ulus, Beşiktaş',
+        region: 'Etiler & Ulus',
+        categoryLabel: 'Michelin Seçkisi • İkonik',
+        michelinStars: 0,
+        greenStar: false,
+        tier: 'ikonik',
+        cuisine: 'Modern Türk & Uluslararası Fine Dining',
+        cuisineGroup: 'european',
+        chef: 'Özgür Özgür & 29 Mutfak Ekibi',
+        avgCost: 9750,
+        avgCostDisplay: '8.000 – 11.500 ₺',
+        dressCode: 'Smart Chic',
+        reservation: '1–2 Hafta Önce',
+        difficulty: 3,
+        purposes: ['nightlife', 'business'],
+        photo: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1200&q=85',
+        summary: "İstanbul'un en görkemli Boğaz teraslarından birinde, yüksek enerjili lüks gastronomi ve şehrin en prestijli gece hayatının birleşimi.",
+        story: "Şehrin gece kültürü ile rafine gastronomiyi en yüksek seviyede birleştiren 29, modern Türk mutfağını dünya klasikleriyle dengeler. Akşam yemeği ilerledikçe loş ışıklar ve müzikle birlikte atmosfer sofistike bir gece deneyimine dönüşür.",
+        signatures: [
+          'Trüflü Pide',
+          'Kuzu Tandır',
+          'El Yapımı Makarnalar',
+          '29 İmza Kokteylleri'
+        ],
+        insider: {
+          bestTable: "Boğaz Köprüsü ve Anadolu Yakası ışıklarını tam karşıdan alan yüksek tavanlı cam cephe.",
+          reservationTip: "Yemek sonrası kulüp & DJ atmosferine bağlanmak istiyorsan 21:00 sonrası ikinci oturumu seç.",
+          extraDetail: "Mimari tasarımı Zeynep Fadıllıoğlu imzası taşır; hem iş dünyasının hem uluslararası misafirlerin İstanbul'daki değişmez adreslerindendir."
+        }
+      }
+    ];
+
+    const CATEGORIES = [
+      { id: 'Tümü', label: 'Tümü (10)' },
+      { id: '2-michelin', label: '2 Michelin' },
+      { id: '1-michelin', label: '1 Michelin' },
+      { id: 'ikonik', label: 'Boğaz & İkonik' }
+    ];
+
+    // Luxury Atmosphere & View Descriptions for VS Comparison Mode
+    const RESTAURANT_ATMOSPHERE = {
+      'turk-fatih-tutak': 'Dramatik açık mutfak, loş sahne ışığı ve tiyatral şef tezgahı',
+      'neolokal': 'Tarihi Osmanlı Bankası kemerleri, Haliç & Süleymaniye silueti',
+      'sankai-by-nagaya': 'Bebek koyuna sıfır, yalnızca 24 kişilik mahrem Japon kulübü',
+      'mikla': '360° Tarihi Yarımada, Ayasofya ve Boğaz çatı panoraması',
+      'arkestra': '1960’lar modernist Etiler villası + üst katta hi-fi plak barı',
+      'nicole': '1901 tarihi manastır terası ve romantik Sultanahmet manzarası',
+      'araka': 'Yeniköy ara sokağında sakin bahçe, gösterişsiz sade lüks',
+      'tugra-ciragan': 'Gerçek Osmanlı sarayının mermer sütunları ve Boğaz’a sıfır teras',
+      'sunset-grill-bar': 'Ulus Parkı tepesinden kesintisiz Boğaz Köprüsü & bahçe terası',
+      'ulus-29': 'Yüksek tavanlı cam cepheden panoramik Boğaz + DJ gece atmosferi'
+    };
+
+    // =========================================================================
+    // 3. LUXURY PHOTOGRAPH BANNER HELPER (WITH AUTOMATIC FALLBACK)
+    // =========================================================================
+    function renderPhotoBanner(r, isModal = false) {
+      const num = String(r.rank).padStart(2, '0');
+      return `
+        <img
+          src="${r.photo}"
+          alt="${r.name} — ${r.neighborhood}"
+          loading="${isModal ? 'eager' : 'lazy'}"
+          onerror="handleImgFallback(this)"
+          class="w-full h-full object-cover ${isModal ? '' : 'luxury-photo'}"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/25 to-obsidian/30 pointer-events-none"></div>
+        <span class="absolute bottom-3 right-4 font-editorial text-4xl font-semibold text-champagne/40 select-none leading-none pointer-events-none">${num}</span>
+      `;
+    }
+
+    function renderMichelinStars(count, greenStar) {
+      let starsHtml = '';
+      for (let i = 0; i < count; i++) {
+        starsHtml += `
+          <svg class="w-3.5 h-3.5 text-champagneLight inline-block" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l2.4 6.6L21 9.5l-5.2 4.3L17.4 21 12 17.3 6.6 21l1.6-7.2L3 9.5l6.6-.9L12 2z"/>
+          </svg>
+        `;
+      }
+      if (greenStar) {
+        starsHtml += `
+          <svg class="w-3.5 h-3.5 text-emerald-400 inline-block ml-0.5" viewBox="0 0 24 24" fill="currentColor" title="Michelin Yeşil Yıldızı">
+            <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/>
+          </svg>
+        `;
+      }
+      return starsHtml;
+    }
+
+    // =========================================================================
+    // 4. APPLICATION STATE
+    // =========================================================================
+    let state = {
+      theme: Store.get('nis_theme', 'dark'),
+      favorites: Store.get('nis_favorites', []),
+      visited: Store.get('nis_visited', []),
+      notes: Store.get('nis_notes', {}),
+      filters: {
+        search: '',
+        category: 'Tümü',
+        region: 'Tümü',
+        sort: 'prestige',
+        favoritesOnly: false,
+        visitedOnly: false
+      },
+      activeId: null,
+      compare: {
+        a: 'turk-fatih-tutak',
+        b: 'sankai-by-nagaya'
+      },
+      concierge: {
+        purpose: 'gastronomy',
+        cuisine: 'any',
+        budget: 'any'
+      }
+    };
+
+    // =========================================================================
+    // 5. THEME TOGGLE
+    // =========================================================================
+    function applyTheme() {
+      const html = document.documentElement;
+      const sun = document.getElementById('sunIcon');
+      const moon = document.getElementById('moonIcon');
+      if (state.theme === 'dark') {
+        html.classList.add('dark');
+        sun.classList.remove('hidden');
+        moon.classList.add('hidden');
+      } else {
+        html.classList.remove('dark');
+        sun.classList.add('hidden');
+        moon.classList.remove('hidden');
+      }
+    }
+
+    function toggleTheme() {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      Store.set('nis_theme', state.theme);
+      applyTheme();
+    }
+
+    // =========================================================================
+    // 6. FILTER, SORT & RENDER CARDS
+    // =========================================================================
+    function renderCategoryPills() {
+      const container = document.getElementById('categoryPills');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const active = state.filters.category === cat.id;
+        return `
+          <button
+            onclick="setCategory('${cat.id}')"
+            class="px-4 py-2 rounded-full text-xs uppercase tracking-[0.14em] whitespace-nowrap transition-all ${
+              active
+                ? 'bg-bronze dark:bg-champagne text-white dark:text-obsidian font-semibold shadow-sm'
+                : 'border gold-hairline text-espresso/75 dark:text-taupe hover:border-bronze dark:hover:border-champagne'
+            }"
+          >
+            ${cat.label}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function getFilteredList() {
+      const q = state.filters.search.trim().toLowerCase();
+
+      let list = RESTAURANTS.filter(r => {
+        if (state.filters.category !== 'Tümü' && r.tier !== state.filters.category) return false;
+        if (state.filters.region !== 'Tümü' && r.region !== state.filters.region) return false;
+        if (state.filters.favoritesOnly && !state.favorites.includes(r.id)) return false;
+        if (state.filters.visitedOnly && !state.visited.includes(r.id)) return false;
+
+        if (q) {
+          const hay = [
+            r.name, r.neighborhood, r.region, r.chef, r.cuisine,
+            r.summary, ...r.signatures
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.filters.sort === 'costDesc') {
+        list.sort((a, b) => b.avgCost - a.avgCost);
+      } else if (state.filters.sort === 'costAsc') {
+        list.sort((a, b) => a.avgCost - b.avgCost);
+      } else if (state.filters.sort === 'difficulty') {
+        list.sort((a, b) => b.difficulty - a.difficulty || a.rank - b.rank);
+      } else {
+        list.sort((a, b) => a.rank - b.rank);
+      }
+
+      return list;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById('restaurantGrid');
+      const empty = document.getElementById('emptyState');
+      const list = getFilteredList();
+
+      // Sync counters
+      document.getElementById('navFavCount').textContent = state.favorites.length;
+      document.getElementById('resultSummary').textContent = `10 seçkin adresten ${list.length} tanesi listeleniyor`;
+      document.getElementById('visitedCounter').textContent = `${state.visited.length} / 10 Ziyaret Edildi`;
+
+      // Sync filter chip styles
+      syncChipStyle('favChipBtn', state.filters.favoritesOnly);
+      syncChipStyle('visitedChipBtn', state.filters.visitedOnly);
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = list.map(r => {
+        const isFav = state.favorites.includes(r.id);
+        const isVisited = state.visited.includes(r.id);
+        const isPeak = r.rank === 1;
+
+        return `
+          <article
+            onclick="openDetailModal('${r.id}')"
+            class="luxury-card group cursor-pointer rounded-2xl overflow-hidden flex flex-col ${isPeak ? 'ring-1 ring-bronze/40 dark:ring-champagne/40' : ''}"
+          >
+            <!-- Full-Bleed Luxury Photograph Banner (16:10) -->
+            <div class="relative aspect-[16/10] w-full bg-obsidian photo-shimmer overflow-hidden border-b gold-hairline">
+              ${renderPhotoBanner(r, false)}
+
+              <!-- Top Overlay Badges -->
+              <div class="absolute top-3.5 left-4 right-4 flex items-center justify-between gap-2">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-champagne/35 text-[11px] uppercase tracking-[0.14em] text-champagneLight shadow-lg">
+                  ${r.michelinStars > 0 ? renderMichelinStars(r.michelinStars, r.greenStar) : '<span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>'}
+                  <span>${r.categoryLabel}</span>
+                </div>
+
+                ${isPeak ? `
+                  <span class="px-2.5 py-1 rounded-full bg-champagne text-obsidian text-[10px] uppercase tracking-[0.18em] font-bold shadow-lg">
+                    2 Michelin • Zirve
+                  </span>
+                ` : `
+                  <span class="px-2.5 py-1 rounded-full bg-obsidian/75 backdrop-blur-md border border-white/15 text-[11px] text-ivory/90">
+                    ${r.region}
+                  </span>
+                `}
+              </div>
+
+              <!-- Neighborhood bottom-left -->
+              <div class="absolute bottom-3 left-4 text-[11px] uppercase tracking-[0.18em] text-ivory/90 font-medium drop-shadow">
+                ${r.neighborhood}
+              </div>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="mb-3">
+                <h3 class="font-editorial text-3xl font-semibold text-espresso dark:text-ivory group-hover:text-bronze dark:group-hover:text-champagneLight transition-colors leading-tight">
+                  ${r.name}
+                </h3>
+                <p class="text-[11px] uppercase tracking-[0.16em] text-bronze dark:text-champagne mt-1">
+                  Şef ${r.chef} &nbsp;•&nbsp; ${r.cuisine}
+                </p>
+              </div>
+
+              <p class="text-sm text-espresso/75 dark:text-taupe font-light leading-relaxed line-clamp-2 mb-5">
+                ${r.summary}
+              </p>
+
+              <!-- 3-Column Luxury Metadata Strip -->
+              <div class="grid grid-cols-3 gap-2 py-3.5 border-t border-b gold-hairline mb-5 text-center sm:text-left">
+                <div>
+                  <span class="block text-[10px] uppercase tracking-[0.14em] text-espresso/55 dark:text-taupe">Kişi Başı Ort.</span>
+                  <span class="font-editorial text-lg font-semibold text-bronze dark:text-champagneLight">${r.avgCostDisplay}</span>
+                </div>
+                <div class="border-l gold-hairline pl-2.5">
+                  <span class="block text-[10px] uppercase tracking-[0.14em] text-espresso/55 dark:text-taupe">Kıyafet Kodu</span>
+                  <span class="text-xs font-medium text-espresso dark:text-ivory block mt-0.5 truncate">${r.dressCode}</span>
+                </div>
+                <div class="border-l gold-hairline pl-2.5">
+                  <span class="block text-[10px] uppercase tracking-[0.14em] text-espresso/55 dark:text-taupe">Rezervasyon</span>
+                  <span class="text-xs font-medium text-espresso dark:text-ivory block mt-0.5 truncate">${r.reservation}</span>
+                </div>
+              </div>
+
+              <!-- Bottom Action Bar -->
+              <div class="mt-auto flex items-center justify-between gap-2">
+                <span class="text-xs uppercase tracking-[0.18em] font-semibold text-bronze dark:text-champagneLight group-hover:translate-x-1 transition-transform inline-flex items-center gap-1.5">
+                  Özel Dosyayı Aç <span>→</span>
+                </span>
+
+                <div class="flex items-center gap-2">
+                  <button
+                    onclick="toggleVisited(event, '${r.id}')"
+                    title="Ziyaret Ettim"
+                    class="px-3 py-1.5 rounded-full border text-[11px] uppercase tracking-[0.1em] flex items-center gap-1 transition-all ${
+                      isVisited
+                        ? 'bg-bronze/15 dark:bg-champagne/20 border-bronze dark:border-champagne text-bronze dark:text-champagneLight font-semibold'
+                        : 'gold-hairline text-espresso/60 dark:text-taupe hover:border-bronze dark:hover:border-champagne'
+                    }"
+                  >
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span class="hidden sm:inline">${isVisited ? 'Ziyaret Edildi' : 'Ziyaret Ettim'}</span>
+                  </button>
+
+                  <button
+                    onclick="toggleFavorite(event, '${r.id}')"
+                    aria-label="Favorilere Ekle"
+                    class="w-9 h-9 rounded-full border flex items-center justify-center transition-all ${
+                      isFav
+                        ? 'bg-bronze/15 dark:bg-champagne/20 border-bronze dark:border-champagne text-bronze dark:text-champagneLight'
+                        : 'gold-hairline text-espresso/55 dark:text-taupe hover:border-bronze dark:hover:border-champagne'
+                    }"
+                  >
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8">
+                      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function syncChipStyle(btnId, active) {
+      const btn = document.getElementById(btnId);
+      if (active) {
+        btn.classList.add('bg-bronze', 'dark:bg-champagne', 'text-white', 'dark:text-obsidian', 'border-bronze', 'dark:border-champagne', 'font-semibold');
+        btn.classList.remove('text-espresso/75', 'dark:text-taupe');
+      } else {
+        btn.classList.remove('bg-bronze', 'dark:bg-champagne', 'text-white', 'dark:text-obsidian', 'border-bronze', 'dark:border-champagne', 'font-semibold');
+        btn.classList.add('text-espresso/75', 'dark:text-taupe');
+      }
+    }
+
+    // =========================================================================
+    // 7. FILTER & USER INTERACTION HANDLERS
+    // =========================================================================
+    function setCategory(catId) {
+      state.filters.category = catId;
+      renderCategoryPills();
+      renderGrid();
+    }
+
+    function toggleFilterChip(key) {
+      state.filters[key] = !state.filters[key];
+      renderGrid();
+    }
+
+    function toggleFavoritesFromNav() {
+      state.filters.favoritesOnly = !state.filters.favoritesOnly;
+      renderGrid();
+      document.getElementById('secki').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function scrollToTop(e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function clearSearch() {
+      state.filters.search = '';
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      renderGrid();
+    }
+
+    function resetFilters() {
+      state.filters = {
+        search: '',
+        category: 'Tümü',
+        region: 'Tümü',
+        sort: 'prestige',
+        favoritesOnly: false,
+        visitedOnly: false
+      };
+      document.getElementById('searchInput').value = '';
+      document.getElementById('clearSearchBtn').classList.add('hidden');
+      document.getElementById('regionSelect').value = 'Tümü';
+      document.getElementById('sortSelect').value = 'prestige';
+      renderCategoryPills();
+      renderGrid();
+      showToast('Tüm filtreler sıfırlandı.');
+    }
+
+    function toggleFavorite(event, id) {
+      if (event) event.stopPropagation();
+      const r = RESTAURANTS.find(x => x.id === id);
+      const idx = state.favorites.indexOf(id);
+      if (idx === -1) {
+        state.favorites.push(id);
+        showToast(`${r.name} favorilerinize eklendi.`);
+      } else {
+        state.favorites.splice(idx, 1);
+        showToast(`${r.name} favorilerden çıkarıldı.`);
+      }
+      Store.set('nis_favorites', state.favorites);
+      renderGrid();
+      if (state.activeId === id) syncModalActionButtons(id);
+    }
+
+    function toggleVisited(event, id) {
+      if (event) event.stopPropagation();
+      const r = RESTAURANTS.find(x => x.id === id);
+      const idx = state.visited.indexOf(id);
+      if (idx === -1) {
+        state.visited.push(id);
+        showToast(`${r.name} ziyaret edilenlere işaretlendi.`);
+      } else {
+        state.visited.splice(idx, 1);
+        showToast(`${r.name} ziyaret listesinden çıkarıldı.`);
+      }
+      Store.set('nis_visited', state.visited);
+      renderGrid();
+      if (state.activeId === id) syncModalActionButtons(id);
+    }
+
+    // =========================================================================
+    // 8. DETAIL MODAL ("ÖZEL DOSYA")
+    // =========================================================================
+    function openDetailModal(id) {
+      const r = RESTAURANTS.find(x => x.id === id);
+      if (!r) return;
+
+      state.activeId = id;
+      const modal = document.getElementById('detailModal');
+
+      // Banner
+      document.getElementById('modalHeaderBanner').innerHTML = `
+        ${renderPhotoBanner(r, true)}
+        <button onclick="closeDetailModal()" aria-label="Kapat" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-obsidian/75 hover:bg-obsidian border border-champagne/40 text-ivory flex items-center justify-center transition-colors shadow-lg">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+        <div class="absolute bottom-3.5 left-5 px-3 py-1 rounded-full bg-obsidian/70 backdrop-blur-md border border-champagne/30 text-[11px] uppercase tracking-[0.2em] text-champagneLight">
+          Özel Dosya • No. ${String(r.rank).padStart(2, '0')}
+        </div>
+      `;
+
+      // Badges
+      document.getElementById('modalBadges').innerHTML = `
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-bronze/10 dark:bg-champagne/15 border gold-hairline text-[11px] uppercase tracking-[0.14em] text-bronze dark:text-champagneLight">
+          ${r.michelinStars > 0 ? renderMichelinStars(r.michelinStars, r.greenStar) : ''}
+          <span>${r.categoryLabel}</span>
+        </span>
+        <span class="px-3 py-1 rounded-full border gold-hairline text-[11px] uppercase tracking-[0.12em] text-espresso/70 dark:text-taupe">
+          ${r.neighborhood}
+        </span>
+      `;
+
+      document.getElementById('modalTitle').textContent = r.name;
+      document.getElementById('modalChefCuisine').textContent = `Şef ${r.chef}  •  ${r.cuisine}`;
+      document.getElementById('modalCost').textContent = r.avgCostDisplay;
+      document.getElementById('modalDress').textContent = r.dressCode;
+      document.getElementById('modalRes').textContent = r.reservation;
+      document.getElementById('modalRegion').textContent = r.region;
+      document.getElementById('modalStory').textContent = r.story;
+
+      // Signature Dishes
+      document.getElementById('modalDishes').innerHTML = r.signatures.map(dish => `
+        <li class="flex items-start gap-2.5">
+          <span class="text-bronze dark:text-champagne text-xs mt-1">◆</span>
+          <span>${dish}</span>
+        </li>
+      `).join('');
+
+      // Insider Special Info
+      document.getElementById('modalBestTable').textContent = r.insider.bestTable;
+      document.getElementById('modalResTip').textContent = r.insider.reservationTip;
+      document.getElementById('modalExtraDetail').textContent = r.insider.extraDetail;
+
+      // Personal Note
+      document.getElementById('modalPersonalNote').value = state.notes[id] || '';
+      document.getElementById('noteStatus').style.opacity = '0';
+
+      // Google Maps URL
+      const mapsQuery = encodeURIComponent(`${r.name} ${r.neighborhood} İstanbul`);
+      document.getElementById('modalMapsLink').href = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
+
+      // Send to VS Comparison button
+      document.getElementById('modalCompareBtn').onclick = () => {
+        closeDetailModal();
+        const otherId = state.compare.b === id
+          ? (RESTAURANTS.find(x => x.id !== id)?.id || RESTAURANTS[0].id)
+          : state.compare.b;
+        setComparePair(id, otherId, true);
+      };
+
+      syncModalActionButtons(id);
+
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function syncModalActionButtons(id) {
+      const isFav = state.favorites.includes(id);
+      const isVisited = state.visited.includes(id);
+
+      const favBtn = document.getElementById('modalFavBtn');
+      favBtn.onclick = () => toggleFavorite(null, id);
+      favBtn.innerHTML = `
+        <svg class="w-4 h-4 ${isFav ? 'text-bronze dark:text-champagneLight' : 'text-espresso/55 dark:text-taupe'}" viewBox="0 0 24 24" fill="${isFav ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="1.8">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+      `;
+
+      const visBtn = document.getElementById('modalVisitedBtn');
+      visBtn.onclick = () => toggleVisited(null, id);
+      visBtn.className = `px-3.5 py-2 rounded-full border text-xs uppercase tracking-[0.12em] flex items-center gap-1.5 transition-colors ${
+        isVisited
+          ? 'bg-bronze/15 dark:bg-champagne/20 border-bronze dark:border-champagne text-bronze dark:text-champagneLight font-semibold'
+          : 'gold-hairline text-espresso/70 dark:text-taupe hover:border-bronze dark:hover:border-champagne'
+      }`;
+      visBtn.innerHTML = `
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>${isVisited ? 'Ziyaret Edildi' : 'Ziyaret Ettim'}</span>
+      `;
+    }
+
+    function closeDetailModal() {
+      document.getElementById('detailModal').classList.add('hidden');
+      document.body.style.overflow = '';
+      state.activeId = null;
+    }
+
+    // Auto-save personal note on input
+    let noteTimer = null;
+    document.getElementById('modalPersonalNote').addEventListener('input', (e) => {
+      if (!state.activeId) return;
+      const val = e.target.value;
+      if (val.trim()) {
+        state.notes[state.activeId] = val;
+      } else {
+        delete state.notes[state.activeId];
+      }
+      Store.set('nis_notes', state.notes);
+
+      const status = document.getElementById('noteStatus');
+      status.style.opacity = '1';
+      clearTimeout(noteTimer);
+      noteTimer = setTimeout(() => { status.style.opacity = '0'; }, 1800);
+    });
+
+    // =========================================================================
+    // 9. INTERACTIVE CONCIERGE MODAL ("BANA RESTORAN ÖNER")
+    // =========================================================================
+    function openConciergeModal() {
+      resetConcierge();
+      document.getElementById('conciergeModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeConciergeModal() {
+      document.getElementById('conciergeModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function selectConciergeOption(group, value, btnEl) {
+      state.concierge[group] = value;
+      const parent = btnEl.parentElement;
+      parent.querySelectorAll('.concierge-opt').forEach(b => {
+        b.classList.remove('bg-bronze/15', 'dark:bg-champagne/20', 'border-bronze', 'dark:border-champagne', 'text-bronze', 'dark:text-champagneLight', 'font-semibold');
+      });
+      btnEl.classList.add('bg-bronze/15', 'dark:bg-champagne/20', 'border-bronze', 'dark:border-champagne', 'text-bronze', 'dark:text-champagneLight', 'font-semibold');
+    }
+
+    function resetConcierge() {
+      state.concierge = { purpose: 'gastronomy', cuisine: 'any', budget: 'any' };
+      document.getElementById('conciergeForm').classList.remove('hidden');
+      document.getElementById('conciergeResult').classList.add('hidden');
+
+      // Highlight default selections
+      ['purposeOptions', 'cuisineOptions', 'budgetOptions'].forEach((id, idx) => {
+        const btns = document.getElementById(id).querySelectorAll('.concierge-opt');
+        btns.forEach(b => b.classList.remove('bg-bronze/15', 'dark:bg-champagne/20', 'border-bronze', 'dark:border-champagne', 'text-bronze', 'dark:text-champagneLight', 'font-semibold'));
+        const defaultBtn = idx === 0 ? btns[0] : btns[btns.length - 1];
+        if (defaultBtn) {
+          defaultBtn.classList.add('bg-bronze/15', 'dark:bg-champagne/20', 'border-bronze', 'dark:border-champagne', 'text-bronze', 'dark:text-champagneLight', 'font-semibold');
+        }
+      });
+    }
+
+    function computeConciergeMatch() {
+      const { purpose, cuisine, budget } = state.concierge;
+
+      let best = RESTAURANTS[0];
+      let bestScore = -1;
+
+      RESTAURANTS.forEach(r => {
+        let score = 0;
+        if (r.purposes.includes(purpose)) score += 5;
+        if (cuisine === 'any' || r.cuisineGroup === cuisine) score += 4;
+        if (budget === 'peak' && r.avgCost >= 10000) score += 4;
+        else if (budget === 'upper' && r.avgCost < 10000) score += 4;
+        else if (budget === 'any') score += 2;
+        score += r.michelinStars * 0.6;
+
+        if (score > bestScore) {
+          bestScore = score;
+          best = r;
+        }
+      });
+
+      const purposeLabels = {
+        gastronomy: 'saf gastronomi şöleni',
+        romantic: 'romantik ve Boğaz manzaralı akşam',
+        business: 'prestijli iş yemeği',
+        nightlife: 'şık ve enerjik gece deneyimi'
+      };
+
+      const matchImg = document.getElementById('matchPhoto');
+      matchImg.dataset.fallbackApplied = '0';
+      matchImg.src = best.photo;
+      matchImg.alt = best.name;
+
+      document.getElementById('matchTitle').textContent = best.name;
+      document.getElementById('matchMeta').textContent = `${best.categoryLabel} • ${best.neighborhood} • Ort. ${best.avgCostDisplay}`;
+      document.getElementById('matchReason').textContent =
+        `Aradığınız ${purposeLabels[purpose]} için ${best.name} en güçlü eşleşme. ${best.summary} İçeriden ipucu: ${best.insider.bestTable}`;
+
+      document.getElementById('openMatchedDossierBtn').onclick = () => {
+        closeConciergeModal();
+        openDetailModal(best.id);
+      };
+
+      document.getElementById('conciergeForm').classList.add('hidden');
+      document.getElementById('conciergeResult').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // 10. INTERACTIVE VS COMPARISON MODULE
+    // =========================================================================
+    function initCompareSelectors() {
+      const selA = document.getElementById('compareSelectA');
+      const selB = document.getElementById('compareSelectB');
+      if (!selA || !selB) return;
+
+      const optionsHtml = RESTAURANTS.map(r =>
+        `<option value="${r.id}">${String(r.rank).padStart(2, '0')}. ${r.name} (${r.region})</option>`
+      ).join('');
+
+      selA.innerHTML = optionsHtml;
+      selB.innerHTML = optionsHtml;
+      selA.value = state.compare.a;
+      selB.value = state.compare.b;
+
+      selA.addEventListener('change', (e) => {
+        state.compare.a = e.target.value;
+        renderCompare();
+      });
+
+      selB.addEventListener('change', (e) => {
+        state.compare.b = e.target.value;
+        renderCompare();
+      });
+
+      renderCompare();
+    }
+
+    function setComparePair(idA, idB, shouldScroll = false) {
+      state.compare.a = idA;
+      state.compare.b = idB;
+      const selA = document.getElementById('compareSelectA');
+      const selB = document.getElementById('compareSelectB');
+      if (selA) selA.value = idA;
+      if (selB) selB.value = idB;
+      renderCompare();
+      if (shouldScroll) {
+        document.getElementById('karsilastir').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function swapCompare() {
+      const temp = state.compare.a;
+      state.compare.a = state.compare.b;
+      state.compare.b = temp;
+      document.getElementById('compareSelectA').value = state.compare.a;
+      document.getElementById('compareSelectB').value = state.compare.b;
+      renderCompare();
+    }
+
+    function renderDifficultyMeter(level) {
+      let dots = '';
+      for (let i = 1; i <= 5; i++) {
+        dots += `<span class="inline-block w-2 h-2 rounded-full ${i <= level ? 'bg-bronze dark:bg-champagneLight' : 'bg-bronze/20 dark:bg-champagne/20'}"></span>`;
+      }
+      return `<div class="inline-flex items-center gap-1 ml-2 align-middle">${dots}</div>`;
+    }
+
+    function renderCompare() {
+      const a = RESTAURANTS.find(r => r.id === state.compare.a) || RESTAURANTS[0];
+      const b = RESTAURANTS.find(r => r.id === state.compare.b) || RESTAURANTS[2];
+
+      // 1. Visual Photo Headers
+      const renderPhotoCard = (r) => `
+        <div class="relative h-52 sm:h-60 overflow-hidden bg-obsidian photo-shimmer group cursor-pointer" onclick="openDetailModal('${r.id}')">
+          <img src="${r.photo}" alt="${r.name}" onerror="handleImgFallback(this)" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/95 via-obsidian/35 to-obsidian/20"></div>
+          <div class="absolute top-3.5 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-champagne/35 text-[10px] uppercase tracking-[0.16em] text-champagneLight">
+            ${r.michelinStars > 0 ? renderMichelinStars(r.michelinStars, r.greenStar) : '<span class="w-1.5 h-1.5 rounded-full bg-champagne"></span>'}
+            <span>${r.categoryLabel}</span>
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-2">
+            <div>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-ivory leading-tight">${r.name}</h3>
+              <p class="text-[11px] uppercase tracking-[0.16em] text-champagneLight/90 mt-0.5">${r.neighborhood}</p>
+            </div>
+            <span class="shrink-0 text-[10px] uppercase tracking-[0.18em] text-ivory/80 border border-white/25 rounded-full px-3 py-1 group-hover:border-champagne group-hover:text-champagneLight transition-colors">
+              Dosya →
+            </span>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('comparePhotos').innerHTML = renderPhotoCard(a) + renderPhotoCard(b);
+
+      // 2. Comparison Criteria Rows
+      const rows = [
+        {
+          label: 'Michelin & Derece',
+          valA: `<span class="inline-flex items-center gap-1.5 font-medium text-espresso dark:text-ivory">${a.michelinStars > 0 ? renderMichelinStars(a.michelinStars, a.greenStar) : ''}${a.categoryLabel}</span>`,
+          valB: `<span class="inline-flex items-center gap-1.5 font-medium text-espresso dark:text-ivory">${b.michelinStars > 0 ? renderMichelinStars(b.michelinStars, b.greenStar) : ''}${b.categoryLabel}</span>`
+        },
+        {
+          label: 'Kişi Başı Ort. Hesap (2027)',
+          valA: `<span class="font-editorial text-xl font-semibold text-bronze dark:text-champagneLight">${a.avgCostDisplay}</span>`,
+          valB: `<span class="font-editorial text-xl font-semibold text-bronze dark:text-champagneLight">${b.avgCostDisplay}</span>`
+        },
+        {
+          label: 'Mutfak & Şef',
+          valA: `<span class="font-medium text-espresso dark:text-ivory block">${a.cuisine}</span><span class="text-xs text-espresso/60 dark:text-taupe">Şef ${a.chef}</span>`,
+          valB: `<span class="font-medium text-espresso dark:text-ivory block">${b.cuisine}</span><span class="text-xs text-espresso/60 dark:text-taupe">Şef ${b.chef}</span>`
+        },
+        {
+          label: 'Manzara & Atmosfer',
+          valA: `<span class="text-sm text-espresso/85 dark:text-ivory/85 font-light">${RESTAURANT_ATMOSPHERE[a.id]}</span>`,
+          valB: `<span class="text-sm text-espresso/85 dark:text-ivory/85 font-light">${RESTAURANT_ATMOSPHERE[b.id]}</span>`
+        },
+        {
+          label: 'Giyim Tarzı & Ambiyans',
+          valA: `<span class="inline-block px-2.5 py-1 rounded-full border gold-hairline text-xs font-medium text-espresso dark:text-ivory">${a.dressCode}</span>`,
+          valB: `<span class="inline-block px-2.5 py-1 rounded-full border gold-hairline text-xs font-medium text-espresso dark:text-ivory">${b.dressCode}</span>`
+        },
+        {
+          label: 'Rezervasyon Zorluğu',
+          valA: `<span class="text-sm font-medium text-espresso dark:text-ivory">${a.reservation}</span>${renderDifficultyMeter(a.difficulty)}`,
+          valB: `<span class="text-sm font-medium text-espresso dark:text-ivory">${b.reservation}</span>${renderDifficultyMeter(b.difficulty)}`
+        },
+        {
+          label: 'Öne Çıkan İmza Tabak',
+          valA: `<span class="text-sm text-espresso/85 dark:text-ivory/90 font-light">◆ ${a.signatures[0]}</span>`,
+          valB: `<span class="text-sm text-espresso/85 dark:text-ivory/90 font-light">◆ ${b.signatures[0]}</span>`
+        },
+        {
+          label: 'En İyi Masa İpucu',
+          valA: `<span class="text-xs sm:text-sm text-espresso/80 dark:text-ivory/85 font-light leading-relaxed">${a.insider.bestTable}</span>`,
+          valB: `<span class="text-xs sm:text-sm text-espresso/80 dark:text-ivory/85 font-light leading-relaxed">${b.insider.bestTable}</span>`
+        }
+      ];
+
+      document.getElementById('compareRows').innerHTML = rows.map(row => `
+        <div class="grid grid-cols-1 sm:grid-cols-12">
+          <div class="sm:col-span-3 px-5 py-3 sm:py-4 bg-alabaster/45 dark:bg-obsidian/40 flex items-center">
+            <span class="text-[11px] uppercase tracking-[0.18em] text-bronze dark:text-champagne font-semibold">${row.label}</span>
+          </div>
+          <div class="sm:col-span-9 grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-bronze/15 dark:divide-champagne/15">
+            <div class="px-5 py-3.5 sm:py-4">
+              <span class="sm:hidden text-[10px] uppercase tracking-[0.15em] text-espresso/50 dark:text-taupe block mb-1">${a.name}</span>
+              ${row.valA}
+            </div>
+            <div class="px-5 py-3.5 sm:py-4">
+              <span class="sm:hidden text-[10px] uppercase tracking-[0.15em] text-espresso/50 dark:text-taupe block mb-1">${b.name}</span>
+              ${row.valB}
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // 3. Smart VS Summary Insight
+      const diff = Math.abs(a.avgCost - b.avgCost);
+      let insightText = '';
+      if (a.id === b.id) {
+        insightText = `İki tarafta da <strong>${a.name}</strong> seçili — kıyaslama yapmak için farklı bir ikinci restoran seçebilirsin.`;
+      } else {
+        const cheaper = a.avgCost < b.avgCost ? a : b;
+        const pricier = a.avgCost < b.avgCost ? b : a;
+        const formattedDiff = diff.toLocaleString('tr-TR');
+        const priceNote = diff === 0
+          ? 'İki restoran da neredeyse aynı ortalama hesap bandında.'
+          : `<strong>${cheaper.name}</strong> kişi başı ortalama ~${formattedDiff} ₺ daha ulaşılabilir; <strong>${pricier.name}</strong> ise daha yüksek bütçeli bir akşam deneyimi sunuyor.`;
+
+        const starNote = a.michelinStars > b.michelinStars
+          ? `Michelin prestijinde <strong>${a.name}</strong> önde.`
+          : b.michelinStars > a.michelinStars
+          ? `Michelin prestijinde <strong>${b.name}</strong> önde.`
+          : `İki mekan da aynı prestij kulvarında yarışıyor.`;
+
+        insightText = `${priceNote} ${starNote}`;
+      }
+
+      document.getElementById('compareSummary').innerHTML = `
+        <div class="flex items-start gap-3">
+          <span class="w-2 h-2 rounded-full bg-bronze dark:bg-champagneLight mt-2 shrink-0"></span>
+          <p class="text-xs sm:text-sm text-espresso/85 dark:text-ivory/90 font-light leading-relaxed">${insightText}</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="openDetailModal('${a.id}')" class="px-4 py-2 rounded-full border gold-hairline hover:border-bronze dark:hover:border-champagne text-[11px] uppercase tracking-[0.14em] text-espresso dark:text-ivory transition-colors">
+            ${a.name.split(' ')[0]} Dosyası
+          </button>
+          <button onclick="openDetailModal('${b.id}')" class="px-4 py-2 rounded-full bg-bronze dark:bg-champagne text-white dark:text-obsidian text-[11px] uppercase tracking-[0.14em] font-semibold transition-colors">
+            ${b.name.split(' ')[0]} Dosyası
+          </button>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 11. TOAST NOTIFICATIONS
+    // =========================================================================
+    function showToast(msg) {
+      const container = document.getElementById('toastContainer');
+      const el = document.createElement('div');
+      el.className = 'pointer-events-auto px-4 py-3 rounded-xl bg-espresso dark:bg-champagne text-ivory dark:text-obsidian text-xs font-medium tracking-wide shadow-xl flex items-center gap-2 transition-all duration-300 translate-y-2 opacity-0';
+      el.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-champagne dark:bg-obsidian"></span><span>${msg}</span>`;
+      container.appendChild(el);
+      requestAnimationFrame(() => el.classList.remove('translate-y-2', 'opacity-0'));
+      setTimeout(() => {
+        el.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => el.remove(), 300);
+      }, 2400);
+    }
+
+    // =========================================================================
+    // 11. EVENT LISTENERS & INIT
+    // =========================================================================
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      state.filters.search = e.target.value;
+      document.getElementById('clearSearchBtn').classList.toggle('hidden', !e.target.value);
+      renderGrid();
+    });
+
+    document.getElementById('regionSelect').addEventListener('change', (e) => {
+      state.filters.region = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById('sortSelect').addEventListener('change', (e) => {
+      state.filters.sort = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById('detailModal').addEventListener('click', (e) => {
+      if (e.target.id === 'detailModal') closeDetailModal();
+    });
+    document.getElementById('conciergeModal').addEventListener('click', (e) => {
+      if (e.target.id === 'conciergeModal') closeConciergeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeDetailModal();
+        closeConciergeModal();
+      }
+    });
+
+    // Boot
+    applyTheme();
+    renderCategoryPills();
+    renderGrid();
+    initCompareSelectors();
+  </script>
+</body>
+</html>
